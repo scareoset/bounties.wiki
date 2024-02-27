@@ -98,6 +98,7 @@ Aside from the system-defined daily objective, players will mainly be driven by 
 *bounties* will need the following internal systems:
 * Bounty-generating grammar
 * User information storage
+
 *bounties* will need the following player-facing systems:
 * Points system
 * User interaction and input
